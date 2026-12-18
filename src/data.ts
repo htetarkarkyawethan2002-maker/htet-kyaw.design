@@ -52,7 +52,7 @@ export const digital: Digital[][] = [
   ],
 ];
 
-// Websites & Apps page: identical to the home-page grid except the fifth card reads "Red Rum Art House".
+// Websites & Apps page: identical to the home-page grid except the fifth card reads "Red Rum Art Haus".
 export const digitalPage: Digital[][] = digital.map((row) =>
-  row.map((p) => (p.count === "05 / 06" ? { ...p, lines: ["Red Rum", "Art House"] as [string, string] } : p))
+  row.map((p) => (p.count === "05 / 06" ? { ...p, lines: ["Red Rum", "Art Haus"] as [string, string] } : p))
 );
