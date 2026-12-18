@@ -3,7 +3,7 @@ export const asset = (filename: string) => `${import.meta.env.BASE_URL}assets/${
 export const PAWS_URL =
   "https://www.figma.com/proto/aE14tBnW7z152ogD07SxdY/Htet-Kyaw-MMP200-Ex3--Landing-Page-Starter--Copy-?node-id=1-29&t=8o9Y7kyq62VywL53-1&scaling=fit-width&content-scaling=fixed";
 export const BMCC_URL =
-  "https://www.figma.com/proto/CaCcHaTDn6Ws95GPsC4ZVl/Htet-KYAW-Final-Project-Template--Copy-?node-id=6049-2&starting-point-node-id=6049%3A2&t=zPMeCuhr5U3Nn7qi-1";
+  "https://www.figma.com/proto/CaCcHaTDn6Ws95GPsC4ZVl/Htet-KYAW-Final-Project-Template--Copy-?node-id=6151-42&p=f&t=5cmQ3ibqNW6wdXLG-1&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=6151%3A42";
 
 export const navItems = [
   { label: "Home", kind: "scroll", target: "top" },
